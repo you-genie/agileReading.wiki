@@ -4,6 +4,7 @@
 * As a user, I can see this month's book
 * As a user, I can see progress of me
 * As a user, I can make / join a group
+* As a user, I can see other member's 독후감
 * As a leader of group, I can see progress of members
 * As a leader of group, I can delete user from the group
 * As a leader of group, I can upload this month's book.
