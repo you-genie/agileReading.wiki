@@ -12,3 +12,4 @@
 * (3) As a leader of a group, I can see the progress of members
 * (3) As a leader of a group, I can delete the user from the group
 * (3) As a leader of a group, I can approve a user who joined a group
+* (3) As a user, I want to see well-designed application
